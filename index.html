@@ -1,0 +1,1964 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SLI – SIANG LIN INDUSTRY CO., LTD. | 祥霖實業有限公司 | Premium Oil Seals & Sealing Solutions</title>
+<meta name="description" content="SIANG LIN INDUSTRY CO., LTD. (SLI) — Taiwan-based manufacturer and global exporter of precision oil seals and sealing solutions since 1974.">
+<meta property="og:title" content="SLI – SIANG LIN INDUSTRY CO., LTD. | Premium Oil Seals Since 1974">
+<meta property="og:description" content="Manufacturer of premium SLI oil seals and sealing solutions trusted by global industries across 5 continents. Based in Taipei, Taiwan.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.sliseal.com.tw">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* ============================================================
+   DESIGN SYSTEM
+   ============================================================ */
+:root {
+  --black:       #0a0a0a;
+  --black-soft:  #111111;
+  --black-card:  #161616;
+  --gold:        #C9A84C;
+  --gold-light:  #E2C074;
+  --gold-dim:    #8B6914;
+  --white:       #FFFFFF;
+  --off-white:   #F7F6F3;
+  --white-90:    rgba(255,255,255,0.9);
+  --white-60:    rgba(255,255,255,0.6);
+  --white-40:    rgba(255,255,255,0.4);
+  --white-20:    rgba(255,255,255,0.2);
+  --white-08:    rgba(255,255,255,0.08);
+  --border:      rgba(201,168,76,0.2);
+  --gray-100:    #f0efec;
+  --gray-400:    #999;
+  --gray-600:    #555;
+  --gray-700:    #444;
+  --font-head:   'Playfair Display', Georgia, serif;
+  --font-body:   'Inter', system-ui, sans-serif;
+  --nav-h:       72px;
+  --transition:  0.3s ease;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; font-size: 16px; }
+body {
+  font-family: var(--font-body);
+  background: var(--white);
+  color: var(--black);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+img { display: block; max-width: 100%; }
+a { text-decoration: none; color: inherit; }
+ul { list-style: none; }
+button { cursor: pointer; font-family: var(--font-body); border: none; background: none; }
+
+.section-pad { padding: 100px 0; }
+.container { max-width: 1200px; margin: 0 auto; padding: 0 40px; }
+
+/* ============================================================
+   TYPOGRAPHY
+   ============================================================ */
+.eyebrow {
+  font-family: var(--font-body);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--gold);
+  display: inline-block;
+  margin-bottom: 16px;
+}
+.eyebrow--white { color: var(--white-60); }
+
+.section-title {
+  font-family: var(--font-head);
+  font-weight: 700;
+  font-size: clamp(32px, 4vw, 52px);
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+.section-title--white { color: var(--white); }
+.section-title--black { color: var(--black); }
+
+/* ============================================================
+   ANIMATIONS
+   ============================================================ */
+.fade-up {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+.fade-up.visible { opacity: 1; transform: translateY(0); }
+.fade-up-delay-1 { transition-delay: 0.1s; }
+.fade-up-delay-2 { transition-delay: 0.2s; }
+.fade-up-delay-3 { transition-delay: 0.3s; }
+.fade-up-delay-4 { transition-delay: 0.4s; }
+.fade-up-delay-5 { transition-delay: 0.5s; }
+
+/* ============================================================
+   1. NAVIGATION
+   ============================================================ */
+#navbar {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 1000;
+  height: var(--nav-h);
+  background: rgba(10,10,10,0.93);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid transparent;
+  transition: border-color var(--transition);
+  display: flex;
+  align-items: center;
+}
+#navbar.scrolled { border-bottom-color: var(--gold); }
+#navbar .container {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.nav-brand { display: flex; align-items: center; gap: 14px; flex-shrink: 0; }
+.nav-monogram {
+  width: 44px; height: 44px;
+  border: 1px solid var(--gold);
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+}
+.nav-monogram span {
+  font-family: var(--font-head);
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--gold);
+  letter-spacing: -0.02em;
+}
+.nav-brand-text { display: flex; flex-direction: column; }
+.nav-brand-en {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--white-90);
+  line-height: 1.2;
+}
+.nav-brand-zh {
+  font-size: 9px;
+  font-weight: 300;
+  letter-spacing: 0.06em;
+  color: var(--white-40);
+  line-height: 1.3;
+  margin-top: 2px;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+.nav-links a {
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--white-60);
+  transition: color var(--transition);
+  position: relative;
+  white-space: nowrap;
+}
+.nav-links a::after {
+  content: '';
+  position: absolute;
+  bottom: -3px; left: 0; right: 0;
+  height: 1px;
+  background: var(--gold);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform var(--transition);
+}
+.nav-links a:hover { color: var(--white); }
+.nav-links a:hover::after { transform: scaleX(1); }
+
+/* Language toggle */
+.lang-toggle {
+  font-family: var(--font-body);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  color: var(--white-60);
+  background: none;
+  border: 1px solid rgba(201,168,76,0.35);
+  padding: 7px 13px;
+  cursor: pointer;
+  transition: color var(--transition), border-color var(--transition);
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+.lang-toggle:hover { color: var(--gold); border-color: var(--gold); }
+
+.btn-quote {
+  font-family: var(--font-body);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--black);
+  background: var(--gold);
+  padding: 10px 20px;
+  border: 1px solid var(--gold);
+  transition: background var(--transition), color var(--transition);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+.btn-quote:hover { background: transparent; color: var(--gold); }
+
+.nav-hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  padding: 4px;
+  cursor: pointer;
+  background: none;
+  border: none;
+  flex-shrink: 0;
+}
+.nav-hamburger span {
+  display: block;
+  width: 24px; height: 1px;
+  background: var(--white);
+  transition: transform var(--transition), opacity var(--transition);
+}
+.nav-hamburger.open span:nth-child(1) { transform: translateY(6px) rotate(45deg); }
+.nav-hamburger.open span:nth-child(2) { opacity: 0; }
+.nav-hamburger.open span:nth-child(3) { transform: translateY(-6px) rotate(-45deg); }
+
+.nav-overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: var(--black);
+  z-index: 999;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 36px;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.nav-overlay.open { display: flex; opacity: 1; }
+.nav-overlay a {
+  font-family: var(--font-head);
+  font-size: 30px;
+  font-weight: 400;
+  color: var(--white-60);
+  transition: color var(--transition);
+}
+.nav-overlay a:hover { color: var(--gold); }
+.nav-overlay .btn-quote { font-size: 12px; padding: 14px 32px; }
+.nav-overlay .lang-toggle {
+  font-size: 12px;
+  padding: 10px 24px;
+  color: var(--white-60);
+}
+
+/* ============================================================
+   2. HERO  (stays black — dramatic opener)
+   ============================================================ */
+#hero {
+  min-height: 100vh;
+  background-color: var(--black);
+  background-image:
+    repeating-linear-gradient(0deg, transparent, transparent 39px, rgba(255,255,255,0.022) 39px, rgba(255,255,255,0.022) 40px),
+    repeating-linear-gradient(90deg, transparent, transparent 39px, rgba(255,255,255,0.022) 39px, rgba(255,255,255,0.022) 40px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: calc(var(--nav-h) + 60px) 40px 80px;
+}
+.hero-label {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 36px;
+}
+.hero-headline {
+  font-family: var(--font-head);
+  font-size: clamp(42px, 7vw, 86px);
+  font-weight: 900;
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+  color: var(--white);
+  max-width: 900px;
+  margin-bottom: 28px;
+}
+.hero-headline em { font-style: italic; color: var(--gold); }
+.hero-sub {
+  font-size: clamp(15px, 1.8vw, 18px);
+  font-weight: 300;
+  color: var(--white-60);
+  max-width: 580px;
+  line-height: 1.7;
+  margin-bottom: 44px;
+}
+.hero-buttons {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-bottom: 56px;
+}
+.btn-primary {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--black);
+  background: var(--gold);
+  padding: 16px 36px;
+  border: 1px solid var(--gold);
+  transition: background var(--transition), color var(--transition);
+  display: inline-block;
+}
+.btn-primary:hover { background: transparent; color: var(--gold); }
+.btn-outline {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--gold);
+  background: transparent;
+  padding: 16px 36px;
+  border: 1px solid var(--gold);
+  transition: background var(--transition), color var(--transition);
+  display: inline-block;
+}
+.btn-outline:hover { background: var(--gold); color: var(--black); }
+.hero-divider {
+  width: 200px;
+  height: 1px;
+  background: var(--gold);
+  margin-bottom: 48px;
+  opacity: 0.45;
+}
+.hero-stats { display: flex; gap: 60px; flex-wrap: wrap; justify-content: center; }
+.hero-stat { text-align: center; }
+.hero-stat-number {
+  font-family: var(--font-head);
+  font-size: clamp(28px, 3.5vw, 40px);
+  font-weight: 700;
+  color: var(--gold);
+  line-height: 1;
+  display: block;
+}
+.hero-stat-label {
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--white-60);
+  display: block;
+  margin-top: 6px;
+}
+
+/* ============================================================
+   3. MARQUEE  (stays dark — thin accent band)
+   ============================================================ */
+.marquee-strip {
+  background: var(--black-soft);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  padding: 15px 0;
+  overflow: hidden;
+  white-space: nowrap;
+}
+.marquee-track { display: inline-flex; animation: marquee 32s linear infinite; }
+.marquee-item {
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--white-40);
+  padding: 0 24px;
+}
+.marquee-diamond { color: var(--gold); font-size: 8px; vertical-align: middle; padding: 0 4px; }
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+/* ============================================================
+   4. ABOUT  (white)
+   ============================================================ */
+#about { background: var(--white); }
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1px 1fr;
+  gap: 0 60px;
+  align-items: start;
+}
+.about-divider { background: var(--gold); opacity: 0.25; }
+.about-left { padding-right: 60px; }
+.about-left .section-title { margin-bottom: 28px; }
+.about-left p { font-size: 15px; line-height: 1.8; color: var(--gray-700); margin-bottom: 20px; }
+.about-left p:last-child { margin-bottom: 0; }
+.about-right { padding-left: 60px; }
+
+.about-stats-card {
+  background: var(--black);
+  padding: 36px;
+  margin-bottom: 24px;
+}
+.about-stats-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 28px 20px; }
+.about-stat-num {
+  font-family: var(--font-head);
+  font-size: 36px;
+  font-weight: 700;
+  color: var(--gold);
+  line-height: 1;
+  display: block;
+}
+.about-stat-label {
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--white-60);
+  display: block;
+  margin-top: 6px;
+}
+
+.about-pillars { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.pillar-card {
+  border: 1px solid #e8e8e8;
+  padding: 18px 20px;
+  border-left: 3px solid var(--gold);
+  transition: box-shadow var(--transition);
+}
+.pillar-card:hover { box-shadow: 0 4px 20px rgba(201,168,76,0.1); }
+.pillar-name {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--black);
+  line-height: 1.4;
+}
+
+/* ============================================================
+   5. PRODUCTS  (white background — dark cards pop on white)
+   ============================================================ */
+#products { background: var(--off-white); }
+.products-header { text-align: center; margin-bottom: 64px; }
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+.product-card {
+  background: var(--black-card);
+  padding: 40px 32px;
+  position: relative;
+  overflow: hidden;
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+.product-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border: 1px solid var(--gold);
+  opacity: 0;
+  transition: opacity var(--transition);
+}
+.product-card:hover::before { opacity: 1; }
+.product-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 16px 48px rgba(0,0,0,0.18);
+}
+
+.product-numeral {
+  font-family: var(--font-head);
+  font-size: 56px;
+  font-weight: 700;
+  color: rgba(201,168,76,0.45);
+  line-height: 1;
+  margin-bottom: 16px;
+  letter-spacing: -0.04em;
+}
+.product-rule { width: 40px; height: 1px; background: var(--gold); margin-bottom: 20px; }
+.product-name {
+  font-family: var(--font-head);
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--white);
+  margin-bottom: 12px;
+  line-height: 1.25;
+}
+.product-desc {
+  font-size: 13px;
+  color: var(--white-60);
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+.product-specs li {
+  font-size: 11px;
+  color: rgba(255,255,255,0.32);
+  letter-spacing: 0.04em;
+  padding: 4px 0;
+  border-bottom: 1px solid var(--white-08);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.product-specs li::before { content: '—'; color: var(--gold); flex-shrink: 0; font-size: 10px; }
+
+.products-cta { text-align: center; margin-top: 52px; }
+.products-cta a {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--black);
+  border-bottom: 1px solid rgba(0,0,0,0.2);
+  padding-bottom: 4px;
+  transition: color var(--transition), border-color var(--transition);
+}
+.products-cta a:hover { color: var(--gold); border-color: var(--gold); }
+
+/* ============================================================
+   6. MATERIALS  (white)
+   ============================================================ */
+#materials { background: var(--white); }
+.materials-header { text-align: center; margin-bottom: 56px; }
+.materials-row { display: flex; gap: 12px; flex-wrap: nowrap; }
+
+.material-card {
+  flex: 1;
+  border: 1px solid #e0e0e0;
+  padding: 0 0 28px;
+  transition: background var(--transition), box-shadow var(--transition);
+  cursor: default;
+}
+.material-top-bar {
+  height: 4px;
+  background: var(--gold);
+  margin-bottom: 28px;
+  transition: box-shadow var(--transition);
+}
+.material-card:hover .material-top-bar { box-shadow: 0 0 14px rgba(201,168,76,0.55); }
+.material-card-inner { padding: 0 24px; }
+.material-abbr {
+  font-family: var(--font-head);
+  font-size: 36px;
+  font-weight: 700;
+  color: var(--black);
+  line-height: 1;
+  margin-bottom: 6px;
+  transition: color var(--transition);
+}
+.material-fullname {
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #888;
+  margin-bottom: 14px;
+  transition: color var(--transition);
+}
+.material-temp {
+  display: inline-block;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  color: var(--white);
+  background: var(--black);
+  padding: 4px 10px;
+  margin-bottom: 16px;
+  transition: background var(--transition), color var(--transition);
+}
+.material-desc { font-size: 12px; line-height: 1.7; color: #555; transition: color var(--transition); }
+
+.material-card:hover {
+  background: var(--black);
+  box-shadow: 0 8px 40px rgba(0,0,0,0.15);
+}
+.material-card:hover .material-abbr { color: var(--white); }
+.material-card:hover .material-fullname { color: var(--white-40); }
+.material-card:hover .material-temp { background: var(--gold); color: var(--black); }
+.material-card:hover .material-desc { color: var(--white-60); }
+
+/* ============================================================
+   7. INDUSTRIES  (off-white bg — dark cards pop)
+   ============================================================ */
+#industries { background: var(--off-white); }
+.industries-intro {
+  display: flex;
+  gap: 80px;
+  align-items: flex-start;
+  margin-bottom: 64px;
+}
+.industries-intro-left { flex: 1; }
+.industries-intro-right {
+  flex: 0 0 320px;
+  padding-top: 44px;
+}
+.industries-intro-right p { font-size: 15px; line-height: 1.8; color: var(--gray-600); }
+
+.industries-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.industry-card {
+  background: var(--black-card);
+  padding: 36px 28px;
+  position: relative;
+  transition: box-shadow var(--transition);
+}
+.industry-card::after {
+  content: '';
+  position: absolute;
+  left: 0; top: 0; bottom: 0;
+  width: 2px;
+  background: var(--gold);
+  transform: scaleY(0);
+  transform-origin: bottom;
+  transition: transform 0.35s ease;
+}
+.industry-card:hover::after { transform: scaleY(1); }
+.industry-card:hover { box-shadow: 0 16px 48px rgba(0,0,0,0.18); }
+
+.industry-name {
+  font-family: var(--font-head);
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--white);
+  margin-bottom: 10px;
+  line-height: 1.2;
+}
+.industry-desc { font-size: 13px; color: var(--white-60); line-height: 1.7; margin-bottom: 20px; }
+.industry-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+.industry-tag {
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--gold);
+  border: 1px solid var(--border);
+  padding: 4px 10px;
+}
+
+/* ============================================================
+   8. WHY CHOOSE SLI  (white)
+   ============================================================ */
+#why { background: var(--white); }
+.why-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: start; }
+.why-left .section-title { margin-bottom: 48px; }
+.why-feature { padding: 24px 0; border-top: 1px solid #e8e8e8; }
+.why-feature:last-child { border-bottom: 1px solid #e8e8e8; }
+.why-feature-name {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--black);
+  margin-bottom: 8px;
+}
+.why-feature-desc { font-size: 14px; line-height: 1.7; color: #666; }
+
+.why-quote-panel {
+  background: var(--black);
+  padding: 60px 48px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  min-height: 400px;
+}
+.why-quote-text {
+  font-family: var(--font-head);
+  font-style: italic;
+  font-size: clamp(18px, 2.2vw, 24px);
+  font-weight: 400;
+  color: var(--white-90);
+  line-height: 1.65;
+  margin-bottom: 32px;
+}
+.why-quote-line { width: 60px; height: 1px; background: var(--gold); margin: 0 auto 20px; }
+.why-quote-attr {
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+/* ============================================================
+   9. GLOBAL PRESENCE  (white bg — dark map panel as accent)
+   ============================================================ */
+#global { background: var(--off-white); }
+.global-header { text-align: center; margin-bottom: 64px; }
+
+.global-map-panel {
+  background: var(--black-card);
+  border: 1px solid var(--border);
+  padding: 40px;
+  margin-bottom: 56px;
+  min-height: 280px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+.world-art { position: relative; width: 100%; max-width: 700px; }
+.world-art svg { width: 100%; height: auto; opacity: 1; }
+
+.global-stat-hero { text-align: center; margin-bottom: 52px; }
+.global-stat-hero-num {
+  font-family: var(--font-head);
+  font-size: clamp(28px, 4vw, 52px);
+  font-weight: 700;
+  color: var(--black);
+  line-height: 1.1;
+  display: block;
+}
+.global-stat-hero-label {
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--gray-400);
+  margin-top: 10px;
+  display: block;
+}
+
+.markets-list { display: flex; flex-direction: column; gap: 20px; max-width: 700px; margin: 0 auto; }
+.market-row { display: flex; flex-direction: column; gap: 8px; }
+.market-row-top { display: flex; align-items: center; justify-content: space-between; }
+.market-name {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--black);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.market-flag { font-size: 16px; }
+.market-count { font-size: 11px; color: var(--gold); font-weight: 500; letter-spacing: 0.06em; }
+.market-bar-bg { height: 2px; background: #ddd; }
+.market-bar-fill {
+  height: 100%;
+  background: var(--gold);
+  transform-origin: left;
+  transform: scaleX(0);
+  transition: transform 1.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.market-bar-fill.animate { transform: scaleX(1); }
+
+/* ============================================================
+   10. CONTACT  (white — left panel stays black)
+   ============================================================ */
+#contact { background: var(--white); }
+.contact-split { display: grid; grid-template-columns: 1fr 1fr; min-height: 600px; }
+.contact-left {
+  background: var(--black);
+  padding: 64px 56px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+.contact-monogram {
+  font-family: var(--font-head);
+  font-size: 56px;
+  font-weight: 700;
+  color: var(--gold);
+  line-height: 1;
+  margin-bottom: 48px;
+}
+.contact-info-list { text-align: left; width: 100%; max-width: 320px; }
+.contact-info-item {
+  padding: 16px 0;
+  border-bottom: 1px solid var(--white-08);
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+.contact-bullet { color: var(--gold); flex-shrink: 0; font-size: 10px; margin-top: 4px; }
+.contact-info-label {
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--gold);
+  display: block;
+  margin-bottom: 3px;
+}
+.contact-info-value { font-size: 15px; color: var(--white-60); line-height: 1.6; }
+.contact-info-value a { color: var(--white-60); transition: color var(--transition); }
+.contact-info-value a:hover { color: var(--gold); }
+
+.contact-right { padding: 64px 56px; }
+.contact-right .eyebrow { margin-bottom: 8px; }
+.contact-right .section-title { margin-bottom: 36px; }
+
+.contact-form { display: flex; flex-direction: column; gap: 20px; }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.form-group { display: flex; flex-direction: column; }
+.form-label {
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--black);
+  margin-bottom: 8px;
+}
+.form-input,
+.form-select,
+.form-textarea {
+  font-family: var(--font-body);
+  font-size: 14px;
+  color: var(--black);
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid #ccc;
+  padding: 10px 0;
+  outline: none;
+  transition: border-color var(--transition);
+  -webkit-appearance: none;
+  border-radius: 0;
+}
+.form-input:focus, .form-select:focus, .form-textarea:focus { border-bottom-color: var(--gold); }
+.form-textarea { resize: vertical; min-height: 100px; }
+.form-select {
+  cursor: pointer;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%230a0a0a' fill='none' stroke-width='1.5'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 4px center;
+  padding-right: 24px;
+}
+
+.btn-submit {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--gold);
+  background: var(--black);
+  border: 1px solid var(--black);
+  padding: 18px;
+  width: 100%;
+  transition: background var(--transition), color var(--transition), border-color var(--transition);
+  cursor: pointer;
+}
+.btn-submit:hover { background: var(--gold); color: var(--black); border-color: var(--gold); }
+.btn-submit.sent { background: transparent; color: var(--gold); border-color: var(--gold); }
+
+/* ============================================================
+   11. FOOTER  (stays dark)
+   ============================================================ */
+#footer { background: var(--black); }
+.footer-top { padding: 72px 0 56px; }
+.footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 60px; }
+.footer-brand-desc { font-size: 13px; line-height: 1.7; color: rgba(255,255,255,0.28); margin-top: 16px; max-width: 240px; }
+.footer-col-title {
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--white-60);
+  margin-bottom: 20px;
+}
+.footer-links { display: flex; flex-direction: column; gap: 10px; }
+.footer-links a { font-size: 13px; color: rgba(255,255,255,0.38); transition: color var(--transition); }
+.footer-links a:hover { color: var(--gold); }
+.footer-brand-logo { display: flex; align-items: center; gap: 12px; margin-bottom: 4px; }
+.footer-monogram {
+  width: 40px; height: 40px;
+  border: 1px solid var(--gold);
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+}
+.footer-monogram span { font-family: var(--font-head); font-size: 16px; font-weight: 700; color: var(--gold); }
+.footer-brand-name-en { font-size: 11px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--white-60); }
+.footer-brand-name-zh { font-size: 9px; font-weight: 300; color: rgba(255,255,255,0.25); margin-top: 2px; }
+
+.footer-rule { height: 1px; background: var(--gold); opacity: 0.18; }
+.footer-bottom { padding: 20px 0; display: flex; justify-content: space-between; align-items: center; }
+.footer-copy { font-size: 11px; color: rgba(255,255,255,0.22); letter-spacing: 0.04em; }
+.footer-meta { font-size: 11px; color: rgba(255,255,255,0.22); letter-spacing: 0.04em; }
+.footer-meta a { color: rgba(255,255,255,0.22); transition: color var(--transition); }
+.footer-meta a:hover { color: var(--gold); }
+
+/* ============================================================
+   BACK TO TOP
+   ============================================================ */
+#back-to-top {
+  position: fixed;
+  bottom: 32px; right: 32px;
+  width: 44px; height: 44px;
+  background: var(--white);
+  border: 1px solid var(--gold);
+  color: var(--gold);
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 900;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity var(--transition), background var(--transition), color var(--transition);
+  cursor: pointer;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+#back-to-top.visible { opacity: 1; pointer-events: auto; }
+#back-to-top:hover { background: var(--gold); color: var(--black); }
+
+/* ============================================================
+   RESPONSIVE — TABLET
+   ============================================================ */
+@media (max-width: 1080px) {
+  .nav-links { gap: 20px; }
+}
+@media (max-width: 960px) {
+  .nav-links { display: none; }
+  .lang-toggle.desktop-only { display: none; }
+  .btn-quote { display: none; }
+  .nav-hamburger { display: flex; }
+
+  .about-grid { grid-template-columns: 1fr; gap: 40px; }
+  .about-divider { display: none; }
+  .about-left { padding-right: 0; }
+  .about-right { padding-left: 0; }
+
+  .products-grid { grid-template-columns: repeat(2, 1fr); }
+  .industries-grid { grid-template-columns: repeat(2, 1fr); }
+  .materials-row { flex-wrap: wrap; }
+  .material-card { flex: 0 0 calc(50% - 6px); }
+
+  .why-grid { grid-template-columns: 1fr; gap: 40px; }
+  .why-quote-panel { min-height: 260px; }
+
+  .contact-split { grid-template-columns: 1fr; }
+  .contact-left { padding: 56px 40px; }
+  .contact-right { padding: 56px 40px; }
+
+  .footer-grid { grid-template-columns: 1fr 1fr; gap: 40px; }
+  .industries-intro { flex-direction: column; gap: 20px; }
+  .industries-intro-right { flex: none; padding-top: 0; }
+}
+@media (max-width: 640px) {
+  .container { padding: 0 20px; }
+  .section-pad { padding: 72px 0; }
+  .hero-buttons { flex-direction: column; align-items: center; }
+  .btn-primary, .btn-outline { width: 100%; max-width: 280px; text-align: center; }
+  .hero-stats { gap: 32px; }
+  .products-grid { grid-template-columns: 1fr; }
+  .industries-grid { grid-template-columns: 1fr; }
+  .materials-row { flex-direction: column; }
+  .material-card { flex: none; }
+  .footer-grid { grid-template-columns: 1fr; gap: 32px; }
+  .form-row { grid-template-columns: 1fr; }
+  .footer-bottom { flex-direction: column; gap: 8px; text-align: center; }
+  .about-stats-grid { grid-template-columns: 1fr 1fr; }
+  .about-pillars { grid-template-columns: 1fr; }
+  .global-stat-hero-num { font-size: clamp(22px, 6vw, 36px); }
+}
+</style>
+</head>
+<body>
+
+<!-- ============================================================
+     NAVIGATION
+     ============================================================ -->
+<nav id="navbar">
+  <div class="container">
+    <a href="#hero" class="nav-brand">
+      <div class="nav-monogram"><span>SLI</span></div>
+      <div class="nav-brand-text">
+        <span class="nav-brand-en">Siang Lin Industry</span>
+        <span class="nav-brand-zh">祥霖實業有限公司</span>
+      </div>
+    </a>
+
+    <div class="nav-right">
+      <div class="nav-links">
+        <a href="#about"      data-i18n="nav-about">About</a>
+        <a href="#products"   data-i18n="nav-products">Products</a>
+        <a href="#materials"  data-i18n="nav-materials">Materials</a>
+        <a href="#industries" data-i18n="nav-industries">Industries</a>
+        <a href="#global"     data-i18n="nav-global">Global</a>
+        <a href="#contact"    data-i18n="nav-contact">Contact</a>
+      </div>
+      <button class="lang-toggle desktop-only" id="lang-toggle-desktop" aria-label="Switch language">中文</button>
+      <a href="#contact" class="btn-quote" data-i18n="nav-cta">Request Quote</a>
+      <button class="nav-hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- Mobile Overlay -->
+<div class="nav-overlay" id="nav-overlay">
+  <a href="#about"      class="overlay-link" data-i18n="nav-about">About</a>
+  <a href="#products"   class="overlay-link" data-i18n="nav-products">Products</a>
+  <a href="#materials"  class="overlay-link" data-i18n="nav-materials">Materials</a>
+  <a href="#industries" class="overlay-link" data-i18n="nav-industries">Industries</a>
+  <a href="#global"     class="overlay-link" data-i18n="nav-global">Global</a>
+  <a href="#contact"    class="overlay-link" data-i18n="nav-contact">Contact</a>
+  <a href="#contact"    class="btn-quote overlay-link" data-i18n="nav-cta">Request Quote</a>
+  <button class="lang-toggle" id="lang-toggle-mobile" aria-label="Switch language">中文</button>
+</div>
+
+<!-- ============================================================
+     HERO
+     ============================================================ -->
+<section id="hero">
+  <p class="hero-label fade-up" data-i18n="hero-label">Precision Sealing Since 1974 &nbsp;·&nbsp; Taipei, Taiwan</p>
+  <h1 class="hero-headline fade-up fade-up-delay-1" data-i18n="hero-h1">Where Precision<br><em>Meets Performance.</em></h1>
+  <p class="hero-sub fade-up fade-up-delay-2" data-i18n="hero-sub">Manufacturer of premium SLI oil seals and sealing solutions trusted by global industries across 5 continents.</p>
+  <div class="hero-buttons fade-up fade-up-delay-3">
+    <a href="#products" class="btn-primary" data-i18n="hero-btn1">Explore Products</a>
+    <a href="#contact"  class="btn-outline" data-i18n="hero-btn2">Request a Quote</a>
+  </div>
+  <div class="hero-divider fade-up fade-up-delay-4"></div>
+  <div class="hero-stats fade-up fade-up-delay-5">
+    <div class="hero-stat">
+      <span class="hero-stat-number">50+</span>
+      <span class="hero-stat-label" data-i18n="stat-years">Years</span>
+    </div>
+    <div class="hero-stat">
+      <span class="hero-stat-number">28+</span>
+      <span class="hero-stat-label" data-i18n="stat-buyers">Global Buyers</span>
+    </div>
+    <div class="hero-stat">
+      <span class="hero-stat-number">500+</span>
+      <span class="hero-stat-label" data-i18n="stat-shipments">US Shipments</span>
+    </div>
+    <div class="hero-stat">
+      <span class="hero-stat-number">5</span>
+      <span class="hero-stat-label" data-i18n="stat-materials">Material Types</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     MARQUEE
+     ============================================================ -->
+<div class="marquee-strip" aria-hidden="true">
+  <div class="marquee-track">
+    <span class="marquee-item" data-i18n="mq-1">Standard Oil Seals</span><span class="marquee-diamond">◆</span>
+    <span class="marquee-item" data-i18n="mq-2">Grease Seals</span><span class="marquee-diamond">◆</span>
+    <span class="marquee-item" data-i18n="mq-3">PTFE / Teflon Seals</span><span class="marquee-diamond">◆</span>
+    <span class="marquee-item" data-i18n="mq-4">Wiper Seals</span><span class="marquee-diamond">◆</span>
+    <span class="marquee-item" data-i18n="mq-5">Leather Hub &amp; Oil Bath</span><span class="marquee-diamond">◆</span>
+    <span class="marquee-item" data-i18n="mq-6">Bonded &amp; Cassette Seals</span><span class="marquee-diamond">◆</span>
+    <span class="marquee-item" data-i18n="mq-7">Automotive</span><span class="marquee-diamond">◆</span>
+    <span class="marquee-item" data-i18n="mq-8">Heavy Trucking</span><span class="marquee-diamond">◆</span>
+    <span class="marquee-item" data-i18n="mq-9">Agriculture</span><span class="marquee-diamond">◆</span>
+    <span class="marquee-item" data-i18n="mq-10">Construction &amp; Mining</span><span class="marquee-diamond">◆</span>
+    <span class="marquee-item" data-i18n="mq-11">Marine &amp; Shipping</span><span class="marquee-diamond">◆</span>
+    <span class="marquee-item" data-i18n="mq-12">General Industrial</span><span class="marquee-diamond">◆</span>
+    <!-- Duplicate for seamless loop -->
+    <span class="marquee-item" data-i18n="mq-1">Standard Oil Seals</span><span class="marquee-diamond">◆</span>
+    <span class="marquee-item" data-i18n="mq-2">Grease Seals</span><span class="marquee-diamond">◆</span>
+    <span class="marquee-item" data-i18n="mq-3">PTFE / Teflon Seals</span><span class="marquee-diamond">◆</span>
+    <span class="marquee-item" data-i18n="mq-4">Wiper Seals</span><span class="marquee-diamond">◆</span>
+    <span class="marquee-item" data-i18n="mq-5">Leather Hub &amp; Oil Bath</span><span class="marquee-diamond">◆</span>
+    <span class="marquee-item" data-i18n="mq-6">Bonded &amp; Cassette Seals</span><span class="marquee-diamond">◆</span>
+    <span class="marquee-item" data-i18n="mq-7">Automotive</span><span class="marquee-diamond">◆</span>
+    <span class="marquee-item" data-i18n="mq-8">Heavy Trucking</span><span class="marquee-diamond">◆</span>
+    <span class="marquee-item" data-i18n="mq-9">Agriculture</span><span class="marquee-diamond">◆</span>
+    <span class="marquee-item" data-i18n="mq-10">Construction &amp; Mining</span><span class="marquee-diamond">◆</span>
+    <span class="marquee-item" data-i18n="mq-11">Marine &amp; Shipping</span><span class="marquee-diamond">◆</span>
+    <span class="marquee-item" data-i18n="mq-12">General Industrial</span><span class="marquee-diamond">◆</span>
+  </div>
+</div>
+
+<!-- ============================================================
+     ABOUT
+     ============================================================ -->
+<section id="about" class="section-pad">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-left">
+        <span class="eyebrow fade-up" data-i18n="about-eyebrow">About SLI</span>
+        <h2 class="section-title section-title--black fade-up fade-up-delay-1" data-i18n="about-h2">Five Decades of<br>Sealing Excellence</h2>
+        <p class="fade-up fade-up-delay-2" data-i18n="about-p1">Founded in 1974 and headquartered in Taipei, Taiwan, SIANG LIN INDUSTRY CO., LTD. has spent over half a century engineering sealing solutions that hold the world's machinery together. From the first precision-turned oil seal to our latest composite cassette designs, every SLI product carries the same unwavering commitment to dimensional accuracy and material integrity.</p>
+        <p class="fade-up fade-up-delay-3" data-i18n="about-p2">Our manufacturing facility and technical team maintain rigorous quality control at every stage — from raw elastomer compounding through final dimensional inspection. We supply OEM manufacturers, aftermarket distributors, and independent importers across the Americas, Europe, Asia Pacific, and Latin America, with over 500 documented shipments to the United States alone.</p>
+        <p class="fade-up fade-up-delay-4" data-i18n="about-p3">Under the leadership of Representative Liang Chao-Shun (梁朝順), SLI continues to expand its global footprint while holding fast to the artisanal precision that has defined the brand since its founding. When reliability cannot be compromised, industry professionals choose SLI.</p>
+      </div>
+      <div class="about-divider"></div>
+      <div class="about-right">
+        <div class="about-stats-card fade-up fade-up-delay-1">
+          <div class="about-stats-grid">
+            <div class="about-stat">
+              <span class="about-stat-num">1974</span>
+              <span class="about-stat-label" data-i18n="as-founded">Year Founded</span>
+            </div>
+            <div class="about-stat">
+              <span class="about-stat-num">28+</span>
+              <span class="about-stat-label" data-i18n="as-buyers">International Buyers</span>
+            </div>
+            <div class="about-stat">
+              <span class="about-stat-num">500+</span>
+              <span class="about-stat-label" data-i18n="as-shipments">US Shipments</span>
+            </div>
+            <div class="about-stat">
+              <span class="about-stat-num">SLI</span>
+              <span class="about-stat-label" data-i18n="as-brand">Brand Identity</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-pillars">
+          <div class="pillar-card fade-up fade-up-delay-2"><div class="pillar-name" data-i18n="pillar-1">Precision<br>Engineering</div></div>
+          <div class="pillar-card fade-up fade-up-delay-3"><div class="pillar-name" data-i18n="pillar-2">Global<br>Distribution</div></div>
+          <div class="pillar-card fade-up fade-up-delay-4"><div class="pillar-name" data-i18n="pillar-3">Proven<br>Reliability</div></div>
+          <div class="pillar-card fade-up fade-up-delay-5"><div class="pillar-name" data-i18n="pillar-4">Material<br>Versatility</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     PRODUCTS
+     ============================================================ -->
+<section id="products" class="section-pad">
+  <div class="container">
+    <div class="products-header">
+      <span class="eyebrow fade-up" data-i18n="prod-eyebrow">Product Range</span>
+      <h2 class="section-title section-title--black fade-up fade-up-delay-1" data-i18n="prod-h2">Our Sealing Solutions</h2>
+    </div>
+    <div class="products-grid">
+      <!-- I -->
+      <div class="product-card fade-up">
+        <div class="product-numeral">I</div>
+        <div class="product-rule"></div>
+        <h3 class="product-name" data-i18n="p1-name">Standard Oil Seals</h3>
+        <p class="product-desc" data-i18n="p1-desc">The industry-standard sealing solution for rotating shafts. Available in single lip (SC) and double lip (TC) configurations with optional garter spring retention for demanding applications.</p>
+        <ul class="product-specs">
+          <li data-i18n="p1-s1">Single lip (SC) configuration</li>
+          <li data-i18n="p1-s2">Double lip (TC) configuration</li>
+          <li data-i18n="p1-s3">Spring-loaded variants available</li>
+          <li data-i18n="p1-s4">Engines, transmissions, differentials</li>
+        </ul>
+      </div>
+      <!-- II -->
+      <div class="product-card fade-up fade-up-delay-1">
+        <div class="product-numeral">II</div>
+        <div class="product-rule"></div>
+        <h3 class="product-name" data-i18n="p2-name">Grease Seals</h3>
+        <p class="product-desc" data-i18n="p2-desc">Purpose-engineered for grease retention in wheel hubs, bearings, and axle assemblies. Prevents contamination ingress while maintaining lubrication integrity under dynamic loads.</p>
+        <ul class="product-specs">
+          <li data-i18n="p2-s1">Wheel hub applications</li>
+          <li data-i18n="p2-s2">Bearing grease retention</li>
+          <li data-i18n="p2-s3">Axle assembly sealing</li>
+          <li data-i18n="p2-s4">Bi-directional lip options</li>
+        </ul>
+      </div>
+      <!-- III -->
+      <div class="product-card fade-up fade-up-delay-2">
+        <div class="product-numeral">III</div>
+        <div class="product-rule"></div>
+        <h3 class="product-name" data-i18n="p3-name">PTFE / Teflon Seals</h3>
+        <p class="product-desc" data-i18n="p3-desc">Where aggressive chemicals and extreme temperatures defeat conventional elastomers. PTFE seals offer unmatched chemical inertness and the widest operational temperature range in our portfolio.</p>
+        <ul class="product-specs">
+          <li data-i18n="p3-s1">−200°C to +260°C range</li>
+          <li data-i18n="p3-s2">Universal chemical resistance</li>
+          <li data-i18n="p3-s3">Ultra-low friction coefficient</li>
+          <li data-i18n="p3-s4">Food &amp; pharma compatible</li>
+        </ul>
+      </div>
+      <!-- IV -->
+      <div class="product-card fade-up fade-up-delay-1">
+        <div class="product-numeral">IV</div>
+        <div class="product-rule"></div>
+        <h3 class="product-name" data-i18n="p4-name">Wiper Seals</h3>
+        <p class="product-desc" data-i18n="p4-desc">Critical protection for hydraulic cylinder rods operating in contaminated environments. SLI wiper seals scrape mud, sand, and debris from rod surfaces before they can damage internal seals.</p>
+        <ul class="product-specs">
+          <li data-i18n="p4-s1">Hydraulic cylinder rod protection</li>
+          <li data-i18n="p4-s2">External contaminant exclusion</li>
+          <li data-i18n="p4-s3">Single &amp; double-acting types</li>
+          <li data-i18n="p4-s4">Construction &amp; mining focus</li>
+        </ul>
+      </div>
+      <!-- V -->
+      <div class="product-card fade-up fade-up-delay-2">
+        <div class="product-numeral">V</div>
+        <div class="product-rule"></div>
+        <h3 class="product-name" data-i18n="p5-name">Leather Hub &amp; Oil Bath Seals</h3>
+        <p class="product-desc" data-i18n="p5-desc">Traditional leather seals remain the preferred choice for agricultural machinery operating in dusty field conditions. SLI leather hub seals offer natural conformability and long service life in oil bath environments.</p>
+        <ul class="product-specs">
+          <li data-i18n="p5-s1">Agricultural tractors</li>
+          <li data-i18n="p5-s2">Combine harvesters &amp; tillers</li>
+          <li data-i18n="p5-s3">Oil bath applications</li>
+          <li data-i18n="p5-s4">Natural conformability</li>
+        </ul>
+      </div>
+      <!-- VI -->
+      <div class="product-card fade-up fade-up-delay-3">
+        <div class="product-numeral">VI</div>
+        <div class="product-rule"></div>
+        <h3 class="product-name" data-i18n="p6-name">Bonded &amp; Cassette Seals</h3>
+        <p class="product-desc" data-i18n="p6-desc">Advanced metal-rubber composite assemblies for the most demanding heavy-duty applications. Cassette seals integrate multiple sealing and exclusion lips in a single pre-assembled unit for easy installation.</p>
+        <ul class="product-specs">
+          <li data-i18n="p6-s1">Heavy trucks &amp; semi-trailers</li>
+          <li data-i18n="p6-s2">Shipping containers</li>
+          <li data-i18n="p6-s3">Bus &amp; coach axles</li>
+          <li data-i18n="p6-s4">Pre-assembled cassette design</li>
+        </ul>
+      </div>
+    </div>
+    <div class="products-cta fade-up">
+      <a href="#contact" data-i18n="prod-cta">View All Products &nbsp;→</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     MATERIALS
+     ============================================================ -->
+<section id="materials" class="section-pad">
+  <div class="container">
+    <div class="materials-header">
+      <span class="eyebrow fade-up" data-i18n="mat-eyebrow">Seal Materials</span>
+      <h2 class="section-title section-title--black fade-up fade-up-delay-1" data-i18n="mat-h2">Engineering for Every Environment</h2>
+    </div>
+    <div class="materials-row">
+      <div class="material-card fade-up">
+        <div class="material-top-bar"></div>
+        <div class="material-card-inner">
+          <div class="material-abbr">NBR</div>
+          <div class="material-fullname" data-i18n="nbr-full">Nitrile Butadiene Rubber</div>
+          <div class="material-temp">−40°C to +120°C</div>
+          <p class="material-desc" data-i18n="nbr-desc">The industry standard. Excellent resistance to petroleum oils and fuels. Ideal for most automotive and industrial sealing applications.</p>
+        </div>
+      </div>
+      <div class="material-card fade-up fade-up-delay-1">
+        <div class="material-top-bar"></div>
+        <div class="material-card-inner">
+          <div class="material-abbr">FKM</div>
+          <div class="material-fullname" data-i18n="fkm-full">Viton® / Fluoroelastomer</div>
+          <div class="material-temp">−20°C to +200°C</div>
+          <p class="material-desc" data-i18n="fkm-desc">Superior heat and chemical resistance. The go-to choice for high-temperature engines, aggressive hydraulic fluids, and fuel systems.</p>
+        </div>
+      </div>
+      <div class="material-card fade-up fade-up-delay-2">
+        <div class="material-top-bar"></div>
+        <div class="material-card-inner">
+          <div class="material-abbr">VMQ</div>
+          <div class="material-fullname" data-i18n="vmq-full">Silicone Rubber</div>
+          <div class="material-temp">−60°C to +220°C</div>
+          <p class="material-desc" data-i18n="vmq-desc">Outstanding performance at thermal extremes. Excellent UV and ozone resistance makes it ideal for outdoor and underhood applications.</p>
+        </div>
+      </div>
+      <div class="material-card fade-up fade-up-delay-3">
+        <div class="material-top-bar"></div>
+        <div class="material-card-inner">
+          <div class="material-abbr">EPDM</div>
+          <div class="material-fullname" data-i18n="epdm-full">Ethylene Propylene Diene</div>
+          <div class="material-temp">−50°C to +150°C</div>
+          <p class="material-desc" data-i18n="epdm-desc">Exceptional resistance to water, steam, and weathering. Preferred for cooling systems, outdoor equipment, and marine environments.</p>
+        </div>
+      </div>
+      <div class="material-card fade-up fade-up-delay-4">
+        <div class="material-top-bar"></div>
+        <div class="material-card-inner">
+          <div class="material-abbr">PTFE</div>
+          <div class="material-fullname" data-i18n="ptfe-full">Polytetrafluoroethylene</div>
+          <div class="material-temp">−200°C to +260°C</div>
+          <p class="material-desc" data-i18n="ptfe-desc">The ultimate chemical barrier. Virtually inert to all media with the broadest temperature range and lowest friction of any sealing material.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     INDUSTRIES
+     ============================================================ -->
+<section id="industries" class="section-pad">
+  <div class="container">
+    <div class="industries-intro">
+      <div class="industries-intro-left">
+        <span class="eyebrow fade-up" data-i18n="ind-eyebrow">Industries Served</span>
+        <h2 class="section-title section-title--black fade-up fade-up-delay-1" data-i18n="ind-h2">Sealing Solutions<br>Across Every Sector</h2>
+      </div>
+      <div class="industries-intro-right fade-up fade-up-delay-2">
+        <p data-i18n="ind-intro">SLI seals operate in some of the world's most demanding environments — from deep-sea marine equipment and heavy mining excavators to high-speed automotive transmissions and agricultural harvesters working in abrasive field conditions.</p>
+      </div>
+    </div>
+    <div class="industries-grid">
+      <div class="industry-card fade-up">
+        <h3 class="industry-name" data-i18n="ind1-name">Automotive</h3>
+        <p class="industry-desc" data-i18n="ind1-desc">Sealing solutions for every drivetrain component. From crankshaft seals to transmission output shafts, SLI products keep engines and gearboxes leak-free.</p>
+        <div class="industry-tags">
+          <span class="industry-tag" data-i18n="ind1-t1">Engines</span>
+          <span class="industry-tag" data-i18n="ind1-t2">Gearboxes</span>
+          <span class="industry-tag" data-i18n="ind1-t3">Wheel Hubs</span>
+          <span class="industry-tag" data-i18n="ind1-t4">Differentials</span>
+        </div>
+      </div>
+      <div class="industry-card fade-up fade-up-delay-1">
+        <h3 class="industry-name" data-i18n="ind2-name">Trucking &amp; Commercial</h3>
+        <p class="industry-desc" data-i18n="ind2-desc">Heavy-duty cassette and bonded seals engineered for the punishing demands of long-haul trucking, buses, and commercial vehicle fleets.</p>
+        <div class="industry-tags">
+          <span class="industry-tag" data-i18n="ind2-t1">Semi-Trailers</span>
+          <span class="industry-tag" data-i18n="ind2-t2">Buses</span>
+          <span class="industry-tag" data-i18n="ind2-t3">Containers</span>
+          <span class="industry-tag" data-i18n="ind2-t4">Axles</span>
+        </div>
+      </div>
+      <div class="industry-card fade-up fade-up-delay-2">
+        <h3 class="industry-name" data-i18n="ind3-name">Agriculture</h3>
+        <p class="industry-desc" data-i18n="ind3-desc">Leather hub seals and oil bath designs proven in tractors, combine harvesters, and tillage equipment operating in the harshest field conditions.</p>
+        <div class="industry-tags">
+          <span class="industry-tag" data-i18n="ind3-t1">Tractors</span>
+          <span class="industry-tag" data-i18n="ind3-t2">Harvesters</span>
+          <span class="industry-tag" data-i18n="ind3-t3">Tillers</span>
+          <span class="industry-tag" data-i18n="ind3-t4">Oil Bath</span>
+        </div>
+      </div>
+      <div class="industry-card fade-up fade-up-delay-1">
+        <h3 class="industry-name" data-i18n="ind4-name">Construction &amp; Mining</h3>
+        <p class="industry-desc" data-i18n="ind4-desc">High-performance wiper and hydraulic seals designed to withstand extreme contamination, shock loads, and the relentless duty cycles of construction machinery.</p>
+        <div class="industry-tags">
+          <span class="industry-tag" data-i18n="ind4-t1">Excavators</span>
+          <span class="industry-tag" data-i18n="ind4-t2">Bulldozers</span>
+          <span class="industry-tag" data-i18n="ind4-t3">Hydraulic Cylinders</span>
+        </div>
+      </div>
+      <div class="industry-card fade-up fade-up-delay-2">
+        <h3 class="industry-name" data-i18n="ind5-name">Marine &amp; Shipping</h3>
+        <p class="industry-desc" data-i18n="ind5-desc">Corrosion-resistant sealing solutions for propeller shafts, port cranes, and cargo handling equipment exposed to saltwater and continuous outdoor operation.</p>
+        <div class="industry-tags">
+          <span class="industry-tag" data-i18n="ind5-t1">Propellers</span>
+          <span class="industry-tag" data-i18n="ind5-t2">Port Cranes</span>
+          <span class="industry-tag" data-i18n="ind5-t3">Cargo Equipment</span>
+        </div>
+      </div>
+      <div class="industry-card fade-up fade-up-delay-3">
+        <h3 class="industry-name" data-i18n="ind6-name">General Industrial</h3>
+        <p class="industry-desc" data-i18n="ind6-desc">Versatile sealing solutions for the full spectrum of industrial rotating and reciprocating equipment — wherever fluid retention and contamination exclusion are critical.</p>
+        <div class="industry-tags">
+          <span class="industry-tag" data-i18n="ind6-t1">Pumps</span>
+          <span class="industry-tag" data-i18n="ind6-t2">Compressors</span>
+          <span class="industry-tag" data-i18n="ind6-t3">Gearboxes</span>
+          <span class="industry-tag" data-i18n="ind6-t4">Motors</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     WHY CHOOSE SLI
+     ============================================================ -->
+<section id="why" class="section-pad">
+  <div class="container">
+    <div class="why-grid">
+      <div class="why-left">
+        <span class="eyebrow fade-up" data-i18n="why-eyebrow">Why SLI</span>
+        <h2 class="section-title section-title--black fade-up fade-up-delay-1" data-i18n="why-h2">The SLI<br>Difference</h2>
+        <div style="height:40px;"></div>
+        <div class="why-feature fade-up fade-up-delay-2">
+          <div class="why-feature-name" data-i18n="why-f1-name">50+ Years Expertise</div>
+          <p class="why-feature-desc" data-i18n="why-f1-desc">More than five decades of focused specialization in oil seal manufacturing. Our institutional knowledge of materials science, tooling, and application engineering is unmatched in the Taiwan sealing industry.</p>
+        </div>
+        <div class="why-feature fade-up fade-up-delay-3">
+          <div class="why-feature-name" data-i18n="why-f2-name">Strict QC Standards</div>
+          <p class="why-feature-desc" data-i18n="why-f2-desc">Every SLI seal undergoes dimensional inspection, hardness testing, and pressure verification before leaving our facility. We hold ourselves to tolerances that exceed standard industry specifications.</p>
+        </div>
+        <div class="why-feature fade-up fade-up-delay-4">
+          <div class="why-feature-name" data-i18n="why-f3-name">Global Export Track Record</div>
+          <p class="why-feature-desc" data-i18n="why-f3-desc">With 28+ verified international buyers and over 500 documented US shipments, SLI has demonstrated the logistics capability and product consistency that global supply chains demand.</p>
+        </div>
+        <div class="why-feature fade-up fade-up-delay-5">
+          <div class="why-feature-name" data-i18n="why-f4-name">Custom OEM Capability</div>
+          <p class="why-feature-desc" data-i18n="why-f4-desc">Beyond standard catalog items, SLI supports OEM customers with custom seal design, prototype development, and private-label manufacturing programs tailored to specific application requirements.</p>
+        </div>
+      </div>
+      <div class="why-right fade-up fade-up-delay-2">
+        <div class="why-quote-panel">
+          <p class="why-quote-text" data-i18n="why-quote">"Quality is not an act — it is a habit. Since 1974, every SLI seal carries that commitment."</p>
+          <div class="why-quote-line"></div>
+          <span class="why-quote-attr">— SIANG LIN INDUSTRY CO., LTD.</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     GLOBAL PRESENCE
+     ============================================================ -->
+<section id="global" class="section-pad">
+  <div class="container">
+    <div class="global-header">
+      <span class="eyebrow fade-up" data-i18n="gl-eyebrow">Global Reach</span>
+      <h2 class="section-title section-title--black fade-up fade-up-delay-1" data-i18n="gl-h2">Trusted Worldwide<br>from Taipei</h2>
+    </div>
+    <div class="global-map-panel fade-up fade-up-delay-2">
+      <div class="world-art">
+        <svg viewBox="0 0 800 420" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs>
+            <pattern id="grid" width="40" height="20" patternUnits="userSpaceOnUse">
+              <path d="M 40 0 L 0 0 0 20" fill="none" stroke="rgba(201,168,76,0.07)" stroke-width="0.5"/>
+            </pattern>
+          </defs>
+          <rect width="800" height="420" fill="url(#grid)"/>
+          <path d="M 80,100 L 120,80 L 180,90 L 200,130 L 190,180 L 160,200 L 120,190 L 90,160 Z" fill="rgba(201,168,76,0.1)" stroke="rgba(201,168,76,0.5)" stroke-width="1"/>
+          <path d="M 160,230 L 190,220 L 200,260 L 195,320 L 175,350 L 155,340 L 145,300 L 150,250 Z" fill="rgba(201,168,76,0.1)" stroke="rgba(201,168,76,0.5)" stroke-width="1"/>
+          <path d="M 360,80 L 420,70 L 440,100 L 430,130 L 400,140 L 370,130 L 355,110 Z" fill="rgba(201,168,76,0.1)" stroke="rgba(201,168,76,0.5)" stroke-width="1"/>
+          <path d="M 370,160 L 420,155 L 440,190 L 435,260 L 410,290 L 385,280 L 365,250 L 360,200 Z" fill="rgba(201,168,76,0.1)" stroke="rgba(201,168,76,0.5)" stroke-width="1"/>
+          <path d="M 450,70 L 580,60 L 620,100 L 610,160 L 570,180 L 510,170 L 460,150 L 440,120 L 445,90 Z" fill="rgba(201,168,76,0.1)" stroke="rgba(201,168,76,0.5)" stroke-width="1"/>
+          <ellipse cx="588" cy="155" rx="8" ry="11" fill="rgba(201,168,76,0.3)" stroke="#C9A84C" stroke-width="1.5"/>
+          <path d="M 600,270 L 660,260 L 690,290 L 680,330 L 645,345 L 610,335 L 595,305 Z" fill="rgba(201,168,76,0.1)" stroke="rgba(201,168,76,0.5)" stroke-width="1"/>
+          <path d="M 588,155 Q 400,100 160,140" stroke="rgba(201,168,76,0.65)" stroke-width="1" fill="none" stroke-dasharray="4,4"/>
+          <path d="M 588,155 Q 500,100 400,105" stroke="rgba(201,168,76,0.65)" stroke-width="1" fill="none" stroke-dasharray="4,4"/>
+          <path d="M 588,155 Q 380,200 175,280" stroke="rgba(201,168,76,0.55)" stroke-width="1" fill="none" stroke-dasharray="4,4"/>
+          <path d="M 588,155 Q 620,210 645,265" stroke="rgba(201,168,76,0.3)" stroke-width="1" fill="none" stroke-dasharray="4,4"/>
+          <circle cx="160" cy="140" r="4" fill="#C9A84C" opacity="0.7"/>
+          <circle cx="400" cy="105" r="4" fill="#C9A84C" opacity="0.7"/>
+          <circle cx="175" cy="280" r="4" fill="#C9A84C" opacity="0.7"/>
+          <circle cx="645" cy="265" r="4" fill="#C9A84C" opacity="0.7"/>
+          <circle cx="588" cy="155" r="5" fill="#C9A84C"/>
+          <circle cx="588" cy="155" r="12" fill="none" stroke="#C9A84C" stroke-width="1" opacity="0.4"/>
+          <text x="130" y="165" font-family="Inter,sans-serif" font-size="9" fill="rgba(255,255,255,0.4)" letter-spacing="1">USA</text>
+          <text x="375" y="100" font-family="Inter,sans-serif" font-size="9" fill="rgba(255,255,255,0.4)" letter-spacing="1">EU</text>
+          <text x="155" y="298" font-family="Inter,sans-serif" font-size="9" fill="rgba(255,255,255,0.4)" letter-spacing="1">LATAM</text>
+          <text x="625" y="295" font-family="Inter,sans-serif" font-size="9" fill="rgba(255,255,255,0.4)" letter-spacing="1">APAC</text>
+          <text x="555" y="180" font-family="Inter,sans-serif" font-size="9" fill="#C9A84C" letter-spacing="1" font-weight="600">TAIPEI</text>
+        </svg>
+      </div>
+    </div>
+
+    <div class="global-stat-hero fade-up">
+      <span class="global-stat-hero-num" data-i18n="gl-stat-num">28+ Countries · 500+ US Shipments</span>
+      <span class="global-stat-hero-label" data-i18n="gl-stat-label">Documented Global Export Track Record</span>
+    </div>
+
+    <div class="markets-list">
+      <div class="market-row fade-up">
+        <div class="market-row-top">
+          <span class="market-name"><span class="market-flag">🇺🇸</span> <span data-i18n="mkt-usa">United States of America</span></span>
+          <span class="market-count" data-i18n="mkt-usa-count">500+ documented shipments</span>
+        </div>
+        <div class="market-bar-bg"><div class="market-bar-fill" style="width:100%"></div></div>
+      </div>
+      <div class="market-row fade-up fade-up-delay-1">
+        <div class="market-row-top">
+          <span class="market-name"><span class="market-flag">🇪🇺</span> <span data-i18n="mkt-eu">European Union</span></span>
+          <span class="market-count" data-i18n="mkt-eu-count">Key export market</span>
+        </div>
+        <div class="market-bar-bg"><div class="market-bar-fill" style="width:75%"></div></div>
+      </div>
+      <div class="market-row fade-up fade-up-delay-2">
+        <div class="market-row-top">
+          <span class="market-name"><span class="market-flag">🌏</span> <span data-i18n="mkt-apac">Asia Pacific</span></span>
+          <span class="market-count" data-i18n="mkt-apac-count">Regional distribution hub</span>
+        </div>
+        <div class="market-bar-bg"><div class="market-bar-fill" style="width:65%"></div></div>
+      </div>
+      <div class="market-row fade-up fade-up-delay-3">
+        <div class="market-row-top">
+          <span class="market-name"><span class="market-flag">🌎</span> <span data-i18n="mkt-latam">Latin America</span></span>
+          <span class="market-count" data-i18n="mkt-latam-count">Growing presence</span>
+        </div>
+        <div class="market-bar-bg"><div class="market-bar-fill" style="width:50%"></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     CONTACT
+     ============================================================ -->
+<section id="contact">
+  <div class="contact-split">
+    <div class="contact-left">
+      <div class="contact-monogram">SLI</div>
+      <ul class="contact-info-list">
+        <li class="contact-info-item">
+          <span class="contact-bullet">◆</span>
+          <div>
+            <span class="contact-info-label" data-i18n="ci-addr-label">Headquarters</span>
+            <span class="contact-info-value" data-i18n="ci-addr">Room 706, No. 1, Section 1<br>Fu Hsing S. Road, Songshan District<br>Taipei City, Taiwan</span>
+          </div>
+        </li>
+        <li class="contact-info-item">
+          <span class="contact-bullet">◆</span>
+          <div>
+            <span class="contact-info-label" data-i18n="ci-tel-label">Telephone</span>
+            <span class="contact-info-value">
+              <a href="tel:+886227810825">+886-2-2781-0825</a><br>
+              <a href="tel:+886227523950">+886-2-2752-3950</a>
+            </span>
+          </div>
+        </li>
+        <li class="contact-info-item">
+          <span class="contact-bullet">◆</span>
+          <div>
+            <span class="contact-info-label" data-i18n="ci-web-label">Website</span>
+            <span class="contact-info-value"><a href="http://www.sliseal.com.tw" target="_blank" rel="noopener">www.sliseal.com.tw</a></span>
+          </div>
+        </li>
+        <li class="contact-info-item">
+          <span class="contact-bullet">◆</span>
+          <div>
+            <span class="contact-info-label" data-i18n="ci-reg-label">Registration No.</span>
+            <span class="contact-info-value">統一編號 04401344</span>
+          </div>
+        </li>
+        <li class="contact-info-item">
+          <span class="contact-bullet">◆</span>
+          <div>
+            <span class="contact-info-label" data-i18n="ci-rep-label">Representative</span>
+            <span class="contact-info-value" data-i18n="ci-rep">Liang Chao-Shun (梁朝順)</span>
+          </div>
+        </li>
+      </ul>
+    </div>
+    <div class="contact-right">
+      <span class="eyebrow" data-i18n="ct-eyebrow">Get in Touch</span>
+      <h2 class="section-title section-title--black" data-i18n="ct-h2">Request a Quote<br>or Product Info</h2>
+      <form class="contact-form" id="contact-form" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label" for="fname" data-i18n="fl-fname">First Name</label>
+            <input class="form-input" type="text" id="fname" name="fname" autocomplete="given-name">
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="lname" data-i18n="fl-lname">Last Name</label>
+            <input class="form-input" type="text" id="lname" name="lname" autocomplete="family-name">
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="company" data-i18n="fl-company">Company</label>
+          <input class="form-input" type="text" id="company" name="company" autocomplete="organization">
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="email" data-i18n="fl-email">Email Address</label>
+          <input class="form-input" type="email" id="email" name="email" autocomplete="email">
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="phone" data-i18n="fl-phone">Phone Number</label>
+          <input class="form-input" type="tel" id="phone" name="phone" autocomplete="tel">
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="product" data-i18n="fl-product">Product Interest</label>
+          <select class="form-select" id="product" name="product">
+            <option value="" disabled selected data-i18n="fo-default">Select a product type</option>
+            <option value="standard" data-i18n="fo-1">Standard Oil Seals</option>
+            <option value="grease"   data-i18n="fo-2">Grease Seals</option>
+            <option value="ptfe"     data-i18n="fo-3">PTFE / Teflon Seals</option>
+            <option value="wiper"    data-i18n="fo-4">Wiper Seals</option>
+            <option value="leather"  data-i18n="fo-5">Leather Hub &amp; Oil Bath Seals</option>
+            <option value="bonded"   data-i18n="fo-6">Bonded &amp; Cassette Seals</option>
+            <option value="oem"      data-i18n="fo-7">Custom OEM</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="message" data-i18n="fl-message">Message</label>
+          <textarea class="form-textarea" id="message" name="message" rows="4" data-i18n-placeholder="fp-message" placeholder="Describe your application, dimensions, material requirements, or quantities…"></textarea>
+        </div>
+        <button type="submit" class="btn-submit" id="submit-btn" data-i18n="fl-submit">Submit Inquiry &nbsp;→</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     FOOTER
+     ============================================================ -->
+<footer id="footer">
+  <div class="footer-top">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand-logo">
+            <div class="footer-monogram"><span>SLI</span></div>
+            <div>
+              <div class="footer-brand-name-en">Siang Lin Industry</div>
+              <div class="footer-brand-name-zh">祥霖實業有限公司</div>
+            </div>
+          </div>
+          <p class="footer-brand-desc" data-i18n="ft-desc">Manufacturer and global exporter of precision oil seals and sealing solutions since 1974. Headquartered in Taipei, Taiwan.</p>
+        </div>
+        <div>
+          <div class="footer-col-title" data-i18n="ft-col-products">Products</div>
+          <div class="footer-links">
+            <a href="#products" data-i18n="p1-name">Standard Oil Seals</a>
+            <a href="#products" data-i18n="p2-name">Grease Seals</a>
+            <a href="#products" data-i18n="p3-name">PTFE / Teflon Seals</a>
+            <a href="#products" data-i18n="p4-name">Wiper Seals</a>
+            <a href="#products" data-i18n="p5-name">Leather Hub &amp; Oil Bath Seals</a>
+            <a href="#products" data-i18n="p6-name">Bonded &amp; Cassette Seals</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer-col-title" data-i18n="ft-col-materials">Materials</div>
+          <div class="footer-links">
+            <a href="#materials">NBR</a>
+            <a href="#materials">FKM (Viton®)</a>
+            <a href="#materials">VMQ (Silicone)</a>
+            <a href="#materials">EPDM</a>
+            <a href="#materials">PTFE</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer-col-title" data-i18n="ft-col-company">Company</div>
+          <div class="footer-links">
+            <a href="#about"      data-i18n="ft-lnk-about">About SLI</a>
+            <a href="#industries" data-i18n="ft-lnk-ind">Industries</a>
+            <a href="#global"     data-i18n="ft-lnk-global">Global Presence</a>
+            <a href="#why"        data-i18n="ft-lnk-why">Why Choose SLI</a>
+            <a href="#contact"    data-i18n="ft-lnk-contact">Contact Us</a>
+            <a href="http://www.sliseal.com.tw" target="_blank" rel="noopener">sliseal.com.tw</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="footer-rule"></div>
+  <div class="container">
+    <div class="footer-bottom">
+      <span class="footer-copy" data-i18n="ft-copy">© 2024 祥霖實業有限公司 SIANG LIN INDUSTRY CO., LTD. All rights reserved.</span>
+      <span class="footer-meta">統一編號 04401344 &nbsp;·&nbsp; <a href="http://www.sliseal.com.tw" target="_blank" rel="noopener">www.sliseal.com.tw</a></span>
+    </div>
+  </div>
+</footer>
+
+<!-- Back to Top -->
+<button id="back-to-top" title="Back to top" aria-label="Back to top">↑</button>
+
+<!-- ============================================================
+     JAVASCRIPT
+     ============================================================ -->
+<script>
+(function () {
+  'use strict';
+
+  /* ─── TRANSLATIONS ─────────────────────────────────────────── */
+  var T = {
+    en: {
+      /* nav */
+      'nav-about': 'About', 'nav-products': 'Products', 'nav-materials': 'Materials',
+      'nav-industries': 'Industries', 'nav-global': 'Global', 'nav-contact': 'Contact',
+      'nav-cta': 'Request Quote',
+      /* hero */
+      'hero-label': 'Precision Sealing Since 1974 &nbsp;·&nbsp; Taipei, Taiwan',
+      'hero-h1': 'Where Precision<br><em>Meets Performance.</em>',
+      'hero-sub': 'Manufacturer of premium SLI oil seals and sealing solutions trusted by global industries across 5 continents.',
+      'hero-btn1': 'Explore Products', 'hero-btn2': 'Request a Quote',
+      'stat-years': 'Years', 'stat-buyers': 'Global Buyers',
+      'stat-shipments': 'US Shipments', 'stat-materials': 'Material Types',
+      /* marquee */
+      'mq-1':'Standard Oil Seals','mq-2':'Grease Seals','mq-3':'PTFE / Teflon Seals',
+      'mq-4':'Wiper Seals','mq-5':'Leather Hub &amp; Oil Bath','mq-6':'Bonded &amp; Cassette Seals',
+      'mq-7':'Automotive','mq-8':'Heavy Trucking','mq-9':'Agriculture',
+      'mq-10':'Construction &amp; Mining','mq-11':'Marine &amp; Shipping','mq-12':'General Industrial',
+      /* about */
+      'about-eyebrow': 'About SLI',
+      'about-h2': 'Five Decades of<br>Sealing Excellence',
+      'about-p1': 'Founded in 1974 and headquartered in Taipei, Taiwan, SIANG LIN INDUSTRY CO., LTD. has spent over half a century engineering sealing solutions that hold the world\'s machinery together. From the first precision-turned oil seal to our latest composite cassette designs, every SLI product carries the same unwavering commitment to dimensional accuracy and material integrity.',
+      'about-p2': 'Our manufacturing facility and technical team maintain rigorous quality control at every stage — from raw elastomer compounding through final dimensional inspection. We supply OEM manufacturers, aftermarket distributors, and independent importers across the Americas, Europe, Asia Pacific, and Latin America, with over 500 documented shipments to the United States alone.',
+      'about-p3': 'Under the leadership of Representative Liang Chao-Shun (梁朝順), SLI continues to expand its global footprint while holding fast to the artisanal precision that has defined the brand since its founding. When reliability cannot be compromised, industry professionals choose SLI.',
+      'as-founded': 'Year Founded', 'as-buyers': 'International Buyers',
+      'as-shipments': 'US Shipments', 'as-brand': 'Brand Identity',
+      'pillar-1': 'Precision<br>Engineering', 'pillar-2': 'Global<br>Distribution',
+      'pillar-3': 'Proven<br>Reliability',  'pillar-4': 'Material<br>Versatility',
+      /* products */
+      'prod-eyebrow': 'Product Range', 'prod-h2': 'Our Sealing Solutions',
+      'p1-name': 'Standard Oil Seals',
+      'p1-desc': 'The industry-standard sealing solution for rotating shafts. Available in single lip (SC) and double lip (TC) configurations with optional garter spring retention for demanding applications.',
+      'p1-s1':'Single lip (SC) configuration','p1-s2':'Double lip (TC) configuration','p1-s3':'Spring-loaded variants available','p1-s4':'Engines, transmissions, differentials',
+      'p2-name': 'Grease Seals',
+      'p2-desc': 'Purpose-engineered for grease retention in wheel hubs, bearings, and axle assemblies. Prevents contamination ingress while maintaining lubrication integrity under dynamic loads.',
+      'p2-s1':'Wheel hub applications','p2-s2':'Bearing grease retention','p2-s3':'Axle assembly sealing','p2-s4':'Bi-directional lip options',
+      'p3-name': 'PTFE / Teflon Seals',
+      'p3-desc': 'Where aggressive chemicals and extreme temperatures defeat conventional elastomers. PTFE seals offer unmatched chemical inertness and the widest operational temperature range in our portfolio.',
+      'p3-s1':'−200°C to +260°C range','p3-s2':'Universal chemical resistance','p3-s3':'Ultra-low friction coefficient','p3-s4':'Food &amp; pharma compatible',
+      'p4-name': 'Wiper Seals',
+      'p4-desc': 'Critical protection for hydraulic cylinder rods operating in contaminated environments. SLI wiper seals scrape mud, sand, and debris from rod surfaces before they can damage internal seals.',
+      'p4-s1':'Hydraulic cylinder rod protection','p4-s2':'External contaminant exclusion','p4-s3':'Single &amp; double-acting types','p4-s4':'Construction &amp; mining focus',
+      'p5-name': 'Leather Hub &amp; Oil Bath Seals',
+      'p5-desc': 'Traditional leather seals remain the preferred choice for agricultural machinery operating in dusty field conditions. SLI leather hub seals offer natural conformability and long service life in oil bath environments.',
+      'p5-s1':'Agricultural tractors','p5-s2':'Combine harvesters &amp; tillers','p5-s3':'Oil bath applications','p5-s4':'Natural conformability',
+      'p6-name': 'Bonded &amp; Cassette Seals',
+      'p6-desc': 'Advanced metal-rubber composite assemblies for the most demanding heavy-duty applications. Cassette seals integrate multiple sealing and exclusion lips in a single pre-assembled unit for easy installation.',
+      'p6-s1':'Heavy trucks &amp; semi-trailers','p6-s2':'Shipping containers','p6-s3':'Bus &amp; coach axles','p6-s4':'Pre-assembled cassette design',
+      'prod-cta': 'View All Products &nbsp;→',
+      /* materials */
+      'mat-eyebrow': 'Seal Materials', 'mat-h2': 'Engineering for Every Environment',
+      'nbr-full':'Nitrile Butadiene Rubber','nbr-desc':'The industry standard. Excellent resistance to petroleum oils and fuels. Ideal for most automotive and industrial sealing applications.',
+      'fkm-full':'Viton® / Fluoroelastomer','fkm-desc':'Superior heat and chemical resistance. The go-to choice for high-temperature engines, aggressive hydraulic fluids, and fuel systems.',
+      'vmq-full':'Silicone Rubber','vmq-desc':'Outstanding performance at thermal extremes. Excellent UV and ozone resistance makes it ideal for outdoor and underhood applications.',
+      'epdm-full':'Ethylene Propylene Diene','epdm-desc':'Exceptional resistance to water, steam, and weathering. Preferred for cooling systems, outdoor equipment, and marine environments.',
+      'ptfe-full':'Polytetrafluoroethylene','ptfe-desc':'The ultimate chemical barrier. Virtually inert to all media with the broadest temperature range and lowest friction of any sealing material.',
+      /* industries */
+      'ind-eyebrow': 'Industries Served', 'ind-h2': 'Sealing Solutions<br>Across Every Sector',
+      'ind-intro': 'SLI seals operate in some of the world\'s most demanding environments — from deep-sea marine equipment and heavy mining excavators to high-speed automotive transmissions and agricultural harvesters working in abrasive field conditions.',
+      'ind1-name':'Automotive','ind1-desc':'Sealing solutions for every drivetrain component. From crankshaft seals to transmission output shafts, SLI products keep engines and gearboxes leak-free.','ind1-t1':'Engines','ind1-t2':'Gearboxes','ind1-t3':'Wheel Hubs','ind1-t4':'Differentials',
+      'ind2-name':'Trucking &amp; Commercial','ind2-desc':'Heavy-duty cassette and bonded seals engineered for the punishing demands of long-haul trucking, buses, and commercial vehicle fleets.','ind2-t1':'Semi-Trailers','ind2-t2':'Buses','ind2-t3':'Containers','ind2-t4':'Axles',
+      'ind3-name':'Agriculture','ind3-desc':'Leather hub seals and oil bath designs proven in tractors, combine harvesters, and tillage equipment operating in the harshest field conditions.','ind3-t1':'Tractors','ind3-t2':'Harvesters','ind3-t3':'Tillers','ind3-t4':'Oil Bath',
+      'ind4-name':'Construction &amp; Mining','ind4-desc':'High-performance wiper and hydraulic seals designed to withstand extreme contamination, shock loads, and the relentless duty cycles of construction machinery.','ind4-t1':'Excavators','ind4-t2':'Bulldozers','ind4-t3':'Hydraulic Cylinders',
+      'ind5-name':'Marine &amp; Shipping','ind5-desc':'Corrosion-resistant sealing solutions for propeller shafts, port cranes, and cargo handling equipment exposed to saltwater and continuous outdoor operation.','ind5-t1':'Propellers','ind5-t2':'Port Cranes','ind5-t3':'Cargo Equipment',
+      'ind6-name':'General Industrial','ind6-desc':'Versatile sealing solutions for the full spectrum of industrial rotating and reciprocating equipment — wherever fluid retention and contamination exclusion are critical.','ind6-t1':'Pumps','ind6-t2':'Compressors','ind6-t3':'Gearboxes','ind6-t4':'Motors',
+      /* why */
+      'why-eyebrow': 'Why SLI', 'why-h2': 'The SLI<br>Difference',
+      'why-quote': '"Quality is not an act — it is a habit. Since 1974, every SLI seal carries that commitment."',
+      'why-f1-name':'50+ Years Expertise','why-f1-desc':'More than five decades of focused specialization in oil seal manufacturing. Our institutional knowledge of materials science, tooling, and application engineering is unmatched in the Taiwan sealing industry.',
+      'why-f2-name':'Strict QC Standards','why-f2-desc':'Every SLI seal undergoes dimensional inspection, hardness testing, and pressure verification before leaving our facility. We hold ourselves to tolerances that exceed standard industry specifications.',
+      'why-f3-name':'Global Export Track Record','why-f3-desc':'With 28+ verified international buyers and over 500 documented US shipments, SLI has demonstrated the logistics capability and product consistency that global supply chains demand.',
+      'why-f4-name':'Custom OEM Capability','why-f4-desc':'Beyond standard catalog items, SLI supports OEM customers with custom seal design, prototype development, and private-label manufacturing programs tailored to specific application requirements.',
+      /* global */
+      'gl-eyebrow': 'Global Reach', 'gl-h2': 'Trusted Worldwide<br>from Taipei',
+      'gl-stat-num': '28+ Countries · 500+ US Shipments',
+      'gl-stat-label': 'Documented Global Export Track Record',
+      'mkt-usa':'United States of America','mkt-usa-count':'500+ documented shipments',
+      'mkt-eu':'European Union','mkt-eu-count':'Key export market',
+      'mkt-apac':'Asia Pacific','mkt-apac-count':'Regional distribution hub',
+      'mkt-latam':'Latin America','mkt-latam-count':'Growing presence',
+      /* contact */
+      'ci-addr-label':'Headquarters','ci-addr':'Room 706, No. 1, Section 1<br>Fu Hsing S. Road, Songshan District<br>Taipei City, Taiwan',
+      'ci-tel-label':'Telephone','ci-web-label':'Website','ci-reg-label':'Registration No.',
+      'ci-rep-label':'Representative','ci-rep':'Liang Chao-Shun (梁朝順)',
+      'ct-eyebrow':'Get in Touch','ct-h2':'Request a Quote<br>or Product Info',
+      'fl-fname':'First Name','fl-lname':'Last Name','fl-company':'Company',
+      'fl-email':'Email Address','fl-phone':'Phone Number','fl-product':'Product Interest',
+      'fo-default':'Select a product type','fo-1':'Standard Oil Seals','fo-2':'Grease Seals',
+      'fo-3':'PTFE / Teflon Seals','fo-4':'Wiper Seals','fo-5':'Leather Hub &amp; Oil Bath Seals',
+      'fo-6':'Bonded &amp; Cassette Seals','fo-7':'Custom OEM',
+      'fl-message':'Message','fp-message':'Describe your application, dimensions, material requirements, or quantities…',
+      'fl-submit':'Submit Inquiry &nbsp;→','fl-sent':'✓ Inquiry Sent',
+      /* footer */
+      'ft-desc':'Manufacturer and global exporter of precision oil seals and sealing solutions since 1974. Headquartered in Taipei, Taiwan.',
+      'ft-col-products':'Products','ft-col-materials':'Materials','ft-col-company':'Company',
+      'ft-lnk-about':'About SLI','ft-lnk-ind':'Industries','ft-lnk-global':'Global Presence',
+      'ft-lnk-why':'Why Choose SLI','ft-lnk-contact':'Contact Us',
+      'ft-copy':'© 2024 祥霖實業有限公司 SIANG LIN INDUSTRY CO., LTD. All rights reserved.',
+    },
+
+    zh: {
+      /* nav */
+      'nav-about': '關於我們', 'nav-products': '產品', 'nav-materials': '材料',
+      'nav-industries': '產業', 'nav-global': '全球', 'nav-contact': '聯絡',
+      'nav-cta': '立即詢價',
+      /* hero */
+      'hero-label': '精密封件製造 · 自1974年 · 台灣台北',
+      'hero-h1': '精密與性能的<br><em>完美結合。</em>',
+      'hero-sub': '祥霖牌頂級油封及密封解決方案製造商，服務遍及全球五大洲各產業。',
+      'hero-btn1': '探索產品', 'hero-btn2': '立即詢價',
+      'stat-years': '年以上', 'stat-buyers': '全球買家',
+      'stat-shipments': '美國出貨次數', 'stat-materials': '材料種類',
+      /* marquee */
+      'mq-1':'標準油封','mq-2':'軸承油脂封件','mq-3':'PTFE 鐵氟龍封件',
+      'mq-4':'刮油密封件','mq-5':'皮革輪轂封件','mq-6':'黏合式及卡匣式封件',
+      'mq-7':'汽車工業','mq-8':'重型卡車','mq-9':'農業機械',
+      'mq-10':'建築及礦業','mq-11':'海洋及航運','mq-12':'一般工業',
+      /* about */
+      'about-eyebrow': '關於祥霖',
+      'about-h2': '五十年封件<br>卓越工藝',
+      'about-p1': '祥霖實業有限公司創立於1974年，總部設於台灣台北市。半個多世紀以來，我們專注於製造讓全球機械正常運轉的密封解決方案。從最初的精密車製油封，到最新的複合卡匣式設計，每一款SLI產品都承載著對尺寸精度與材料完整性的堅定承諾。',
+      'about-p2': '我們的製造設施與技術團隊在每一個生產環節執行嚴格的品質管制，從原料彈性體配方調配到最終尺寸檢驗，一絲不苟。我們為美洲、歐洲、亞太及拉丁美洲的OEM製造商、售後市場經銷商及獨立進口商提供產品，僅美國一地的記錄在案出貨次數即已超過500次。',
+      'about-p3': '在代表人梁朝順先生的領導下，祥霖實業持續拓展全球版圖，同時堅守創廠以來定義品牌的精工製造精神。當可靠性不容妥協，業界專業人士選擇SLI。',
+      'as-founded': '創立年份', 'as-buyers': '國際買家',
+      'as-shipments': '美國出貨次數', 'as-brand': '品牌標識',
+      'pillar-1': '精密<br>工程', 'pillar-2': '全球<br>配銷',
+      'pillar-3': '品質<br>可靠',  'pillar-4': '材料<br>多元',
+      /* products */
+      'prod-eyebrow': '產品系列', 'prod-h2': '我們的密封解決方案',
+      'p1-name': '標準油封',
+      'p1-desc': '旋轉軸密封的業界標準解決方案。提供單唇（SC）及雙唇（TC）規格，並可選配彈簧壓環，適用於高要求應用場合。',
+      'p1-s1':'單唇（SC）規格','p1-s2':'雙唇（TC）規格','p1-s3':'可選配彈簧壓環','p1-s4':'引擎、變速箱、差速器',
+      'p2-name': '軸承油脂封件',
+      'p2-desc': '專為輪轂、軸承及車軸組件的油脂保留而設計。防止外部污染物入侵，同時在動態負載下維持潤滑完整性。',
+      'p2-s1':'輪轂應用','p2-s2':'軸承油脂保留','p2-s3':'車軸組件密封','p2-s4':'雙向唇部可選',
+      'p3-name': 'PTFE / 鐵氟龍封件',
+      'p3-desc': '當侵蝕性化學品與極端溫度使傳統彈性體失效時，PTFE封件以無與倫比的化學惰性及最寬廣的操作溫度範圍應對挑戰。',
+      'p3-s1':'−200°C 至 +260°C 溫度範圍','p3-s2':'全面耐化學性','p3-s3':'超低摩擦係數','p3-s4':'適用食品及製藥',
+      'p4-name': '刮油密封件',
+      'p4-desc': '在污染環境中運作的液壓缸活塞桿的關鍵保護。SLI刮油密封件可在泥土、沙粒及碎屑損壞內部封件前，將污染物從桿面刮除。',
+      'p4-s1':'液壓缸活塞桿保護','p4-s2':'排除外部污染物','p4-s3':'單向及雙向作動型','p4-s4':'建築及礦業專用',
+      'p5-name': '皮革輪轂及油浴封件',
+      'p5-desc': '傳統皮革封件仍是在塵土飛揚的田間作業農業機械的首選。SLI皮革輪轂封件在油浴環境中具備天然的貼合性及長使用壽命。',
+      'p5-s1':'農業拖拉機','p5-s2':'聯合收割機及耕耘機','p5-s3':'油浴應用','p5-s4':'天然貼合性',
+      'p6-name': '黏合式及卡匣式封件',
+      'p6-desc': '為最嚴苛重型應用而設計的先進金屬—橡膠複合組件。卡匣式封件將多重密封及排除唇部整合於單一預組裝單元，方便安裝。',
+      'p6-s1':'重型卡車及半掛車','p6-s2':'貨運集裝箱','p6-s3':'客車及大巴車軸','p6-s4':'預組裝卡匣設計',
+      'prod-cta': '查看所有產品 &nbsp;→',
+      /* materials */
+      'mat-eyebrow': '封件材料', 'mat-h2': '為各種環境精心設計',
+      'nbr-full':'丁腈橡膠','nbr-desc':'業界標準材料，對石油和燃料具有優異耐受性，適用於大多數汽車和工業密封應用。',
+      'fkm-full':'Viton® / 氟彈性體','fkm-desc':'卓越的耐熱及耐化學性，適用於高溫引擎、侵蝕性液壓油及燃油系統的首選材料。',
+      'vmq-full':'矽橡膠','vmq-desc':'在溫度極端環境下表現出色，優異的耐紫外線及臭氧性，非常適合戶外和引擎艙應用。',
+      'epdm-full':'乙丙橡膠','epdm-desc':'對水、蒸汽及風化的卓越抵抗力，適用於冷卻系統、戶外設備及海洋環境。',
+      'ptfe-full':'聚四氟乙烯','ptfe-desc':'最終的化學屏障，幾乎對所有介質呈惰性，溫度範圍最寬，摩擦係數最低。',
+      /* industries */
+      'ind-eyebrow': '服務產業', 'ind-h2': '跨領域的<br>密封解決方案',
+      'ind-intro': 'SLI封件在世界上最嚴苛的環境中運作——從深海海洋設備和重型礦業挖掘機，到高速汽車傳動系統和在磨蝕性田間條件下作業的農業收割機。',
+      'ind1-name':'汽車工業','ind1-desc':'針對所有傳動部件的密封解決方案。從曲軸封件到變速箱輸出軸，SLI產品確保引擎和變速箱無洩漏運行。','ind1-t1':'引擎','ind1-t2':'變速箱','ind1-t3':'輪轂','ind1-t4':'差速器',
+      'ind2-name':'卡車及商用車','ind2-desc':'為長途運輸卡車、客車及商用車隊嚴苛需求所設計的重型卡匣及黏合封件。','ind2-t1':'半掛車','ind2-t2':'客車','ind2-t3':'集裝箱','ind2-t4':'車軸',
+      'ind3-name':'農業機械','ind3-desc':'皮革輪轂封件及油浴設計，在拖拉機、聯合收割機和在最惡劣田間條件下作業的耕作設備中得到驗證。','ind3-t1':'拖拉機','ind3-t2':'收割機','ind3-t3':'耕耘機','ind3-t4':'油浴',
+      'ind4-name':'建築及礦業','ind4-desc':'高性能刮油及液壓封件，旨在承受建築機械極端污染、衝擊負載和持續作業工作週期。','ind4-t1':'挖掘機','ind4-t2':'推土機','ind4-t3':'液壓缸',
+      'ind5-name':'海洋及航運','ind5-desc':'耐腐蝕密封解決方案，適用於長期暴露於鹽水和戶外作業的螺旋槳軸、港口起重機及貨物裝卸設備。','ind5-t1':'螺旋槳','ind5-t2':'港口起重機','ind5-t3':'貨物設備',
+      'ind6-name':'一般工業','ind6-desc':'適用於全系列工業旋轉及往復設備的多功能密封解決方案，凡需要流體保留和污染物排除的場合均適用。','ind6-t1':'泵浦','ind6-t2':'壓縮機','ind6-t3':'齒輪箱','ind6-t4':'馬達',
+      /* why */
+      'why-eyebrow': '為何選擇祥霖', 'why-h2': '祥霖的<br>差異所在',
+      'why-quote': '「品質不是一種行為，而是一種習慣。自1974年以來，每一款SLI封件都承載著這份承諾。」',
+      'why-f1-name':'五十年以上專業積累','why-f1-desc':'超過半世紀專注於油封製造的深厚積累。我們在材料科學、模具和應用工程方面的專業知識在台灣密封行業無可比擬。',
+      'why-f2-name':'嚴格品質管制','why-f2-desc':'每款SLI封件在離開工廠前均須通過尺寸檢驗、硬度測試和壓力驗證。我們的公差標準超出業界規範。',
+      'why-f3-name':'全球出口業績','why-f3-desc':'擁有28個以上經驗證的國際買家及超過500次記錄在案的美國出貨，SLI已展示全球供應鏈所需的物流能力和產品一致性。',
+      'why-f4-name':'客製化OEM能力','why-f4-desc':'超越標準目錄品項，SLI支持OEM客戶進行客製化封件設計、原型開發及私標製造計畫，針對特定應用需求量身打造。',
+      /* global */
+      'gl-eyebrow': '全球覆蓋', 'gl-h2': '從台北出發<br>遍及全球',
+      'gl-stat-num': '28個以上國家 · 500次以上美國出貨',
+      'gl-stat-label': '記錄在案的全球出口業績',
+      'mkt-usa':'美利堅合眾國','mkt-usa-count':'500次以上記錄在案出貨',
+      'mkt-eu':'歐洲聯盟','mkt-eu-count':'主要出口市場',
+      'mkt-apac':'亞太地區','mkt-apac-count':'區域配銷中心',
+      'mkt-latam':'拉丁美洲','mkt-latam-count':'持續增長中',
+      /* contact */
+      'ci-addr-label':'總部地址','ci-addr':'台灣台北市松山區<br>復興南路一段1號706室',
+      'ci-tel-label':'電話','ci-web-label':'網站','ci-reg-label':'統一編號',
+      'ci-rep-label':'代表人','ci-rep':'梁朝順',
+      'ct-eyebrow':'立即聯絡','ct-h2':'詢價或<br>產品資訊',
+      'fl-fname':'名字','fl-lname':'姓氏','fl-company':'公司名稱',
+      'fl-email':'電子郵件','fl-phone':'聯絡電話','fl-product':'產品類型',
+      'fo-default':'請選擇產品類型','fo-1':'標準油封','fo-2':'軸承油脂封件',
+      'fo-3':'PTFE 鐵氟龍封件','fo-4':'刮油密封件','fo-5':'皮革輪轂及油浴封件',
+      'fo-6':'黏合式及卡匣式封件','fo-7':'客製化OEM',
+      'fl-message':'訊息內容','fp-message':'請描述您的應用場合、規格尺寸、材料需求或採購數量…',
+      'fl-submit':'提交詢價 &nbsp;→','fl-sent':'✓ 詢價已送出',
+      /* footer */
+      'ft-desc':'精密油封及密封解決方案製造商，自1974年起出口全球。總部位於台灣台北。',
+      'ft-col-products':'產品','ft-col-materials':'材料','ft-col-company':'公司',
+      'ft-lnk-about':'關於祥霖','ft-lnk-ind':'服務產業','ft-lnk-global':'全球佈局',
+      'ft-lnk-why':'為何選擇SLI','ft-lnk-contact':'聯絡我們',
+      'ft-copy':'© 2024 祥霖實業有限公司 SIANG LIN INDUSTRY CO., LTD. 版權所有。',
+    }
+  };
+
+  /* ─── LANGUAGE STATE ────────────────────────────────────────── */
+  var currentLang = 'en';
+
+  function applyLang(lang) {
+    currentLang = lang;
+    var map = T[lang];
+
+    /* Update all [data-i18n] elements */
+    document.querySelectorAll('[data-i18n]').forEach(function (el) {
+      var key = el.getAttribute('data-i18n');
+      if (map[key] !== undefined) el.innerHTML = map[key];
+    });
+
+    /* Update [data-i18n-placeholder] elements */
+    document.querySelectorAll('[data-i18n-placeholder]').forEach(function (el) {
+      var key = el.getAttribute('data-i18n-placeholder');
+      if (map[key] !== undefined) el.placeholder = map[key];
+    });
+
+    /* Update toggle button labels */
+    var label = lang === 'en' ? '中文' : 'EN';
+    var dtBtn = document.getElementById('lang-toggle-desktop');
+    var mbBtn = document.getElementById('lang-toggle-mobile');
+    if (dtBtn) dtBtn.textContent = label;
+    if (mbBtn) mbBtn.textContent = label;
+
+    /* Update html lang attribute */
+    document.documentElement.lang = lang === 'en' ? 'zh-TW' : 'en';
+  }
+
+  function toggleLang() {
+    applyLang(currentLang === 'en' ? 'zh' : 'en');
+  }
+
+  document.getElementById('lang-toggle-desktop').addEventListener('click', toggleLang);
+  document.getElementById('lang-toggle-mobile').addEventListener('click', toggleLang);
+
+  /* ─── NAVBAR SCROLL ─────────────────────────────────────────── */
+  var navbar = document.getElementById('navbar');
+  var btt    = document.getElementById('back-to-top');
+  window.addEventListener('scroll', function () {
+    navbar.classList.toggle('scrolled', window.scrollY > 40);
+    btt.classList.toggle('visible', window.scrollY > 400);
+  }, { passive: true });
+
+  /* ─── BACK TO TOP ───────────────────────────────────────────── */
+  btt.addEventListener('click', function () {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* ─── MOBILE MENU ───────────────────────────────────────────── */
+  var hamburger = document.getElementById('hamburger');
+  var overlay   = document.getElementById('nav-overlay');
+  hamburger.addEventListener('click', function () {
+    var open = overlay.classList.contains('open');
+    overlay.classList.toggle('open', !open);
+    hamburger.classList.toggle('open', !open);
+    document.body.style.overflow = open ? '' : 'hidden';
+  });
+  overlay.querySelectorAll('a').forEach(function (link) {
+    link.addEventListener('click', function () {
+      overlay.classList.remove('open');
+      hamburger.classList.remove('open');
+      document.body.style.overflow = '';
+    });
+  });
+
+  /* ─── INTERSECTION OBSERVER (fade-up) ───────────────────────── */
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (entry.isIntersecting) entry.target.classList.add('visible');
+    });
+  }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+  document.querySelectorAll('.fade-up').forEach(function (el) { io.observe(el); });
+
+  /* ─── MARKET BAR ANIMATION ──────────────────────────────────── */
+  var barIo = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (entry.isIntersecting) {
+        entry.target.querySelectorAll('.market-bar-fill').forEach(function (fill) {
+          setTimeout(function () { fill.classList.add('animate'); }, 200);
+        });
+      }
+    });
+  }, { threshold: 0.5 });
+  document.querySelectorAll('.market-bar-bg').forEach(function (bg) { barIo.observe(bg); });
+
+  /* ─── FORM SUBMIT ───────────────────────────────────────────── */
+  var form      = document.getElementById('contact-form');
+  var submitBtn = document.getElementById('submit-btn');
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    submitBtn.innerHTML = T[currentLang]['fl-sent'] || '✓ Sent';
+    submitBtn.classList.add('sent');
+    submitBtn.disabled = true;
+  });
+
+  /* ─── HERO ENTRANCE (immediate) ─────────────────────────────── */
+  document.querySelectorAll('#hero .fade-up').forEach(function (el, i) {
+    setTimeout(function () { el.classList.add('visible'); }, 120 + i * 130);
+  });
+
+})();
+</script>
+</body>
+</html>
